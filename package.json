@@ -1,6 +1,6 @@
 {
   "name": "@lucid-softworks/http-router",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Method and path routing with typed Web API handler contexts.",
   "keywords": [
     "http",
