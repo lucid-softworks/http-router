@@ -8,6 +8,7 @@ import { HttpRouter } from "@lucid-softworks/http-router";
 const router = new HttpRouter().get("/users/:id", (_request, context) =>
   Response.json({ id: context.params.id }),
 );
+const request = new Request("https://example.com/users/42");
 const response = await router.handle(request);
 ```
 
